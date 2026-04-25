@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from app.metrics import get_system_metrics
-from app.alerts import check_alerts
+from .metrics import get_system_metrics
+from .alerts import check_alerts
 
 app = FastAPI()
 
